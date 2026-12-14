@@ -1,0 +1,1 @@
+After running pytest with the HTML report command in the main README, the report.html file will be created in this folder.
